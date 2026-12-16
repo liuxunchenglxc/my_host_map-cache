@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+public/*.min.js
+public/*.min.css
+public/vendor
+.DS_Store
+*.log
+data
+public/vendor/style/*.zh.json
+public/vendor/style/*.zh.min.json

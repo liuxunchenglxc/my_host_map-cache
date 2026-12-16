@@ -1,0 +1,12 @@
+Esri World Imagery
+/map-api/esri-world-imagery/{z}/{y}/{x}
+
+OpenStreetMap standard
+/map-api/openstreetmap/{z}/{x}/{y}.png
+
+OpenStreetMap vector
+样式：/map-api/openstreetmap-vector/tilejson.json
+源：/map-api/openstreetmap-vector/{z}/{x}/{y}.mvt
+
+AWS Terrain Tiles
+/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png

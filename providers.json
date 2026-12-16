@@ -1,0 +1,104 @@
+{
+  "esri-world-imagery": {
+    "baseUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile",
+    "headers": {
+      "User-Agent": "My Personal Map/1.0 (+https://hc.lxc.nya.je:24687/map/; contact: liuxunchenglxc@outlook.com)",
+      "Referer": "https://hc.lxc.nya.je:24687/map/"
+    },
+    "queryParams": {},
+    "defaultTtlSeconds": 1296000,
+    "maxTtlSeconds": 2592000,
+    "maxObjectBytes": 524288,
+    "forwardHeaders": [
+      "accept",
+      "accept-language"
+    ],
+    "allowedRedirectHosts": [],
+    "cacheEnabled": true
+  },
+  "openstreetmap": {
+    "baseUrl": "https://tile.openstreetmap.org",
+    "headers": {
+      "User-Agent": "My Personal Map/1.0 (+https://hc.lxc.nya.je:24687/map/; contact: liuxunchenglxc@outlook.com)",
+      "Referer": "https://hc.lxc.nya.je:24687/map/"
+    },
+    "queryParams": {},
+    "defaultTtlSeconds": 1296000,
+    "maxTtlSeconds": 2592000,
+    "maxObjectBytes": 524288,
+    "forwardHeaders": [
+      "accept",
+      "accept-language"
+    ],
+    "allowedRedirectHosts": [],
+    "cacheEnabled": true
+  },
+  "openstreetmap-vector": {
+    "baseUrl": "https://vector.openstreetmap.org/shortbread_v1",
+    "headers": {
+      "User-Agent": "My Personal Map/1.0 (+https://hc.lxc.nya.je:24687/map/; contact: liuxunchenglxc@outlook.com)",
+      "Referer": "https://hc.lxc.nya.je:24687/map/"
+    },
+    "queryParams": {},
+    "defaultTtlSeconds": 1296000,
+    "maxTtlSeconds": 2592000,
+    "maxObjectBytes": 524288,
+    "forwardHeaders": [
+      "accept",
+      "accept-language"
+    ],
+    "allowedRedirectHosts": [],
+    "cacheEnabled": true
+  },
+  "openstreetmap-vector-font": {
+    "baseUrl": "https://vector.openstreetmap.org/styles/shortbread/fonts",
+    "headers": {
+      "User-Agent": "My Personal Map/1.0 (+https://hc.lxc.nya.je:24687/map/; contact: liuxunchenglxc@outlook.com)",
+      "Referer": "https://hc.lxc.nya.je:24687/map/"
+    },
+    "queryParams": {},
+    "defaultTtlSeconds": 1296000,
+    "maxTtlSeconds": 2592000,
+    "maxObjectBytes": 2048000,
+    "forwardHeaders": [
+      "accept",
+      "accept-language"
+    ],
+    "allowedRedirectHosts": [],
+    "cacheEnabled": true
+  },
+  "aws-terrain": {
+    "baseUrl": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium",
+    "headers": {
+      "User-Agent": "My Personal Map/1.0 (+https://hc.lxc.nya.je:24687/map/; contact: liuxunchenglxc@outlook.com)",
+      "Referer": "https://hc.lxc.nya.je:24687/map/"
+    },
+    "queryParams": {},
+    "defaultTtlSeconds": 1296000,
+    "maxTtlSeconds": 2592000,
+    "maxObjectBytes": 524288,
+    "forwardHeaders": [
+      "accept",
+      "accept-language"
+    ],
+    "allowedRedirectHosts": [],
+    "cacheEnabled": true
+  },
+  "openfreemap": {
+    "baseUrl": "https://tiles.openfreemap.org/",
+    "headers": {
+      "User-Agent": "My Personal Map/1.0 (+https://hc.lxc.nya.je:24687/map/; contact: liuxunchenglxc@outlook.com)",
+      "Referer": "https://hc.lxc.nya.je:24687/map/"
+    },
+    "queryParams": {},
+    "defaultTtlSeconds": 1296000,
+    "maxTtlSeconds": 2592000,
+    "maxObjectBytes": 524288,
+    "forwardHeaders": [
+      "accept",
+      "accept-language"
+    ],
+    "allowedRedirectHosts": [],
+    "cacheEnabled": true
+  }
+}
