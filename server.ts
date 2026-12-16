@@ -1254,7 +1254,7 @@ function errorMessage(error: unknown): string {
 async function cacheStats(): Promise<{ entries: number; bytes: number }> {
   return await queryCacheTotals();
 }
-async function handler(request: Request): Promise<Response> {
+export async function handleRequest(request: Request): Promise<Response> {
   const url = new URL(request.url);
   const path = url.pathname;
   if (request.method === "OPTIONS" && (path === BASE_PATH || path.startsWith(`${BASE_PATH}/`))) {
@@ -1335,4 +1335,6 @@ console.log(`[map-cache] providers: ${[...providers.keys()].join(", ")}`);
 console.log(`[map-cache] storage cap: ${(CACHE_MAX_BYTES / 1048576).toFixed(1)} MiB`);
 console.log("[map-cache] payload transport: native BYTES over SurrealDB CBOR RPC; no JSON/Base64 body encoding");
 console.log(`[map-cache] database maintenance interval: ${(CLEANUP_INTERVAL_MS / 1000).toFixed(0)}s`);
-Deno.serve({ hostname: HOST, port: PORT }, handler);
+if (import.meta.main) {
+  Deno.serve({ hostname: HOST, port: PORT }, handleRequest);
+}
