@@ -1324,13 +1324,18 @@ export async function handleRequest(request: Request): Promise<Response> {
 }
 
 await initializeDatabase();
-setInterval(() => {
+const cleanupTimer = setInterval(() => {
   if (cleanupRunning) return;
   cleanupRunning = true;
   void cleanupOldEntries().catch((error) => {
     console.error(`[map-cache] database cleanup failed: ${errorMessage(error)}`);
   }).finally(() => { cleanupRunning = false; });
 }, CLEANUP_INTERVAL_MS);
+
+export async function dispose(): Promise<void> {
+  clearInterval(cleanupTimer);
+  while (cleanupRunning) await new Promise((resolve) => setTimeout(resolve, 50));
+}
 console.log(`[map-cache] providers: ${[...providers.keys()].join(", ")}`);
 console.log(`[map-cache] storage cap: ${(CACHE_MAX_BYTES / 1048576).toFixed(1)} MiB`);
 console.log("[map-cache] payload transport: native BYTES over SurrealDB CBOR RPC; no JSON/Base64 body encoding");
