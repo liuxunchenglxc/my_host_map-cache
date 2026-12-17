@@ -129,11 +129,12 @@ let cleanupRunning = false;
 async function loadProviders(): Promise<Map<string, ProviderConfig>> {
   const configPath = Deno.env.get("MAP_PROVIDERS")?.trim();
   if (!configPath) throw new Error("MAP_PROVIDERS is required and must point to a JSON configuration file");
+  const configUrl = new URL(configPath, import.meta.url);
   let raw: string;
   try {
-    raw = await Deno.readTextFile(configPath);
+    raw = await Deno.readTextFile(configUrl);
   } catch (error) {
-    throw new Error(`Failed to read MAP_PROVIDERS file "${configPath}": ${errorMessage(error)}`);
+    throw new Error(`Failed to read MAP_PROVIDERS file "${configPath}" (resolved to "${configUrl.href}"): ${errorMessage(error)}`);
   }
   let parsed: unknown;
   try {
